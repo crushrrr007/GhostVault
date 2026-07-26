@@ -1,0 +1,59 @@
+# Environment variables and secrets.
+# Never commit a deployer key. `.env.example` files are intentionally tracked.
+.env
+.env.*
+!.env.example
+contracts/.env
+contracts/.env.*
+!contracts/.env.example
+*.pem
+*.key
+*.keystore
+secrets.json
+secrets.*.json
+mnemonic.txt
+.secret
+
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js build output
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Smart contract build artifacts.
+# Unanchored so they match at the repo root and under contracts/.
+# NOTE: contracts/deployments/ is deliberately NOT ignored -- those JSON files
+# are the on-chain proof records for the deployment.
+artifacts/
+artifacts-unit/
+cache/
+cache-unit/
+typechain-types/
+coverage/
+coverage.json
+ignition/deployments/
+
+# Test and tooling output
+test-results/
+playwright-report/
+/tmp/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp

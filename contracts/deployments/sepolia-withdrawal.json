@@ -1,0 +1,15 @@
+{
+  "chainId": 11155111,
+  "vault": "0xdf6b47910195c345749ea593ca9d11ceecbf6c69",
+  "adapter": "0x12CBdc324D5f000EB949F49ffEeD6C4b84b389B6",
+  "withdrawalId": "0",
+  "requestedWei": "50000000000000",
+  "acceptedWei": "50000000000000",
+  "requestTransaction": "0x879c506c5c5546436819bbd48f88d45f15d1e054ffe9d0a76c11c7af44add8d7",
+  "finalizationTransaction": "0xb46b4d576bd610b0253fefa5bf668ab8ace2fa3cafed2d841818fa0421c500d2",
+  "recipientWethBefore": "0",
+  "recipientWethAfter": "50000000000000",
+  "adapterAWethBefore": "100000000000000",
+  "adapterAWethAfter": "50000000000000",
+  "withdrawalVerified": true
+}

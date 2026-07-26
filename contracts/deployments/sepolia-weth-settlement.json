@@ -1,0 +1,19 @@
+{
+  "chainId": 11155111,
+  "asset": "WETH",
+  "amountWei": "100000000000000",
+  "vault": "0xdf6b47910195c345749ea593ca9d11ceecbf6c69",
+  "adapter": "0x12CBdc324D5f000EB949F49ffEeD6C4b84b389B6",
+  "settlementId": "0",
+  "encryptedHandle": "0x0000aa36a72301f8f25d195497d0cb2e26f5b677aca921384c2f5f16a6bfbdfe",
+  "wrapTransaction": "0x2ebed27844a10e8c7afb73f63e6f96bc3e68be2d356b2ad639ff7e0eab0eb804",
+  "depositTransaction": "0xe3f7d890904511cad2e549b54a6310f3faff5094037afdb518fba0d2590a0eaf",
+  "requestTransaction": "0xf1206223493fdc6f931f6891b5d2eedfcb89763c885e7dea87ad2e24f2ce00cb",
+  "publicValue": "100000000000000",
+  "decryptionProof": "0x123d334ffb7b47c22acf6f424459900f3d6838541fa05bc3691d8c6ab00b29dc57cd88e661c05e9539e81f46813f4884cd3c6509452a8f83ec7e725de9d7c9f61b00000000000000000000000000000000000000000000000000005af3107a4000",
+  "backingTransaction": "0x2158b89afefd98cebf28e7a3e91ebb24f01aa6d6f50eb4382fc2b122ca6259c7",
+  "finalizationTransaction": "0x6d799e15c21cbf1eb9fd9edeba709863f5e22b9754c79307c942cc82c7b2e94c",
+  "adapterAWethBefore": "0",
+  "adapterAWethAfter": "100000000000000",
+  "aaveSupplyVerified": true
+}

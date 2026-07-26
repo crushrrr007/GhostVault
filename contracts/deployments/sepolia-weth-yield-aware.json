@@ -1,0 +1,18 @@
+{
+  "version": "yield-aware-wrapper-v1",
+  "deployedAt": "2026-07-23T09:02:03.292Z",
+  "chainId": 11155111,
+  "deployer": "0x5c5ea9f0b73348f2103c2b333fa59bf1fcfc6ac1",
+  "contracts": {
+    "ghostVault": "0x4082c88042ed02634b0abca5ebf1309ab3bcaad5",
+    "confidentialAsset": "0x32aa7055d058ffd36f8b30a1ee7a869258a20759",
+    "aaveAdapter": "0xE757E4CAB9c1b6C4eD1264ff61ee158bcC26E4B1"
+  },
+  "dependencies": {
+    "aavePool": "0x6Ae43d3271ff6888e7Fc43Fd7321a503ff738951",
+    "assetSymbol": "WETH",
+    "asset": "0xC558DBdd856501FCd9aaF1E62eae57A9F0629a3c",
+    "aToken": "0x5b071b590a59395fE4025A0Ccc1FcC931AAc1830",
+    "assetDecimals": 18
+  }
+}

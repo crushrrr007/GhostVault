@@ -1,0 +1,12 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GhostVault">
+  <rect width="180" height="180" rx="40" fill="#C86A1E" />
+  <g stroke="#FCF8F2" stroke-width="12" stroke-linecap="round">
+    <circle cx="90" cy="90" r="45" />
+    <path d="M90 25V44" />
+    <path d="M90 136V155" />
+    <path d="M25 90H44" />
+    <path d="M136 90H155" />
+  </g>
+  <circle cx="90" cy="80" r="12" fill="#FCF8F2" />
+  <path d="M84 87H96L101 112H79L84 87Z" fill="#FCF8F2" />
+</svg>

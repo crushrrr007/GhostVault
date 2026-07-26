@@ -1,0 +1,22 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "deployer": "0x5c5ea9f0b73348f2103c2b333fa59bf1fcfc6ac1",
+  "contracts": {
+    "ghostVault": "0xdf6b47910195c345749ea593ca9d11ceecbf6c69",
+    "aaveAdapter": "0x12CBdc324D5f000EB949F49ffEeD6C4b84b389B6"
+  },
+  "dependencies": {
+    "aavePool": "0x6Ae43d3271ff6888e7Fc43Fd7321a503ff738951",
+    "weth": "0xC558DBdd856501FCd9aaF1E62eae57A9F0629a3c",
+    "aWeth": "0x5b071b590a59395fE4025A0Ccc1FcC931AAc1830",
+    "noxCompute": "0x24Ef36Ec5b626D7DCD09a98F3083c2758F0F77bF"
+  },
+  "features": [
+    "encrypted per-user shares",
+    "confidential withdrawal requests",
+    "selective auditor access",
+    "asynchronous Nox-to-Aave settlement"
+  ],
+  "status": "deployed; live accounting validation pending"
+}

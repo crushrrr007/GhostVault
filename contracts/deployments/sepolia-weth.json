@@ -1,0 +1,20 @@
+{
+  "chainId": 11155111,
+  "network": "ethereum-sepolia",
+  "deployer": "0x5c5ea9f0b73348f2103c2b333fa59bf1fcfc6ac1",
+  "contracts": {
+    "ghostVault": "0x234a63d12a523443c4f0745eea7c053b04deb82b",
+    "aaveAdapter": "0x20939FD70BDe37214DC6Aa33C17bABe46F5D1b7A"
+  },
+  "dependencies": {
+    "aavePool": "0x6Ae43d3271ff6888e7Fc43Fd7321a503ff738951",
+    "weth": "0xC558DBdd856501FCd9aaF1E62eae57A9F0629a3c",
+    "aWeth": "0x5b071b590a59395fE4025A0Ccc1FcC931AAc1830"
+  },
+  "asset": {
+    "symbol": "WETH",
+    "decimals": 18
+  },
+  "status": "deployed",
+  "settlementProof": "pending"
+}

@@ -1,0 +1,22 @@
+{
+  "chainId": 11155111,
+  "network": "ethereum-sepolia",
+  "deployedAt": "2026-07-22",
+  "deployer": "0x5c5ea9f0b73348f2103c2b333fa59bf1fcfc6ac1",
+  "contracts": {
+    "ghostVault": "0x3948d2cd4ea856301b3a9fa686cb968bbc7653d4",
+    "aaveAdapter": "0x19B42704D081821C0Da9f6F4C4Cee09A31B15c36"
+  },
+  "dependencies": {
+    "noxCompute": "0x24Ef36Ec5b626D7DCD09a98F3083c2758F0F77bF",
+    "aaveV3Pool": "0x6Ae43d3271ff6888e7Fc43Fd7321a503ff738951",
+    "usdc": "0x94a9D9AC8a22534E3FaCa9F4e7F2E2cf85d5E4C8",
+    "aUsdc": "0x16dA4541aD1807f4443d92D26044C1147406EB80"
+  },
+  "verification": {
+    "bytecodePresent": true,
+    "explorer": "https://sepolia.etherscan.io/address/0x3948d2cd4ea856301b3a9fa686cb968bbc7653d4",
+    "sourceVerified": false,
+    "settlementProven": false
+  }
+}

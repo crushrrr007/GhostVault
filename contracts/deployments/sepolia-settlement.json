@@ -1,0 +1,13 @@
+{
+  "chainId": 11155111,
+  "vault": "0x3948d2cd4ea856301b3a9fa686cb968bbc7653d4",
+  "settlementId": "0",
+  "amountUsdcUnits": "1000000",
+  "encryptedHandle": "0x0000aa36a72301eb0eccdc53d7fcd31a84a17225dfcef79aac00ca44e1045b01",
+  "depositTransaction": null,
+  "requestTransaction": "0x0325516d1a583077b84119f418be02b324faa01ecfa84c02869237892c7733a0",
+  "publicValue": "1000000",
+  "decryptionProof": "0x388982b43888f5d96c998e9eaf0f5e86d154c379905d4a52f5dbb54e0ed632a501493e0f069e23b9cbbc405a4f2cb3abb70adbbb135f55e77a48683a8ffc93bf1b00000000000000000000000000000000000000000000000000000000000f4240",
+  "finalizationTransaction": null,
+  "aaveSupplyVerified": false
+}
